@@ -251,5 +251,7 @@ A3/
 ---
 
 **Author:** Anish Kayastha
+
 **Course:** AT82.05 Artificial Intelligence: Natural Language Understanding  
+
 **Assignment:** A3 - Make Your Own Machine Translation Language
